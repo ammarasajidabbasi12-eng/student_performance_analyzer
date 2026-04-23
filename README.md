@@ -45,7 +45,21 @@ Steps performed:
 * Students grouped by city
 
 ---
+## 📊 Results
 
+- Average score: 88.75
+- Top student: khalid
+- Most students from: riyadh
+
+## 📈 Visualization
+ <img width="1536" height="754" alt="VISUAL" src="https://github.com/user-attachments/assets/7e14eb5d-37e3-4a6f-8f84-c297a57216dc" />
+
+## 📁 Project Structure
+student_data_cleaning/
+│
+├── cleaning.py
+├── README.md
+├── requirements.txt
 ## 🛠️ Tools Used
 
 * Python
